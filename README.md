@@ -41,6 +41,6 @@ Right now I'm building a phishing and malicious-link detection dashboard with th
 
 ---
 
-## 📈 Contributions
+## 🟩 Contribution Graph
 
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=lfowler51&theme=github-compact&hide_border=true)
+![Contribution graph](https://ghchart.rshah.org/lfowler51)
