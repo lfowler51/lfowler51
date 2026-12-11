@@ -33,8 +33,14 @@ Right now I'm building a phishing and malicious-link detection dashboard with th
 
 ## 🚀 Projects
 
-| Project | Description | Tech | Dates | Link |
+| Project | Description | Tech Stack | Dates | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **StutterSong** | Full-stack web app that recommends one of 30 songs to help users improve speech. Trained a custom 2-layer CNN on 20k audio files using frozen Wav2Vec2 layers (~65% average accuracy across 3 stuttering types). | Python, PyTorch, React | Aug - Nov 2026 | (https://github.com/lfowler51/Stutter-Song) |
+| **StutterSong** | Full-stack web app that recommends one of 30 songs to help users improve speech. Trained a custom 2-layer CNN on 20k audio files using frozen Wav2Vec2 layers (~65% average accuracy across 3 stuttering types). | Python, PyTorch, Next.js, Wav2Vec2, Firebase, SciKit-Learn | Aug - Nov 2026 | (https://github.com/lfowler51/Stutter-Song) |
 | **MemeArena** (HopHacks 2026) | Built in 36 hours with 3 teammates. Quantifies real-time popularity of 51 internet trends using 110M analyzed tweets to bridge generational understanding gaps. | Python, SQL, APIs, Full-Stack | Sep 2026 | (https://github.com/lfowler51/HopHacks-2026-MemeArena) |
 | **Justab** | Receipt-scanning app that splits a check among groups of 20+ people. Led backend development of price detection, item add/remove, and the party system. | Python, Supabase, Docker, Tesseract OCR, TypeScript, React | May - Jul 2026 | (https://github.com/lfowler51/Justab) |
+
+---
+
+## 📈 Contributions
+
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=lfowler51&theme=github-compact&hide_border=true)
