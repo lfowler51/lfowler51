@@ -38,9 +38,19 @@ Right now I'm building a phishing and malicious-link detection dashboard with th
 | **StutterSong** | Full-stack web app that recommends one of 30 songs to help users improve speech. Trained a custom 2-layer CNN on 20k audio files using frozen Wav2Vec2 layers (~65% average accuracy across 3 stuttering types). | Python, PyTorch, Next.js, Wav2Vec2, Firebase, SciKit-Learn | Aug - Nov 2026 | (https://github.com/lfowler51/Stutter-Song) |
 | **MemeArena** (HopHacks 2026) | Built in 36 hours with 3 teammates. Quantifies real-time popularity of 51 internet trends using 110M analyzed tweets to bridge generational understanding gaps. | Python, SQL, APIs, Full-Stack | Sep 2026 | (https://github.com/lfowler51/HopHacks-2026-MemeArena) |
 | **Justab** | Receipt-scanning app that splits a check among groups of 20+ people. Led backend development of price detection, item add/remove, and the party system. | Python, Supabase, Docker, Tesseract OCR, TypeScript, React | May - Jul 2026 | (https://github.com/lfowler51/Justab) |
+| **Currently Brainstorming Next Project** | **If You Have Any Ideas For A Hackathon or Normal Project And Want To Collaborate Contact Me Using The Info Below!** | | | | 
+
+---
+
+## 🌐 Connect With Me  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/liam-fowler5100/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:liam5140@aol.com)
 
 ---
 
 ## 🟩 Contribution Graph
 
 ![Contribution graph](https://ghchart.rshah.org/lfowler51)
+
+**Contributions (As Of 12/11/26): 70**
