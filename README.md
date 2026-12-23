@@ -1,15 +1,15 @@
-# Hi 👋, I'm Liam
-### 🔭 I build full-stack apps, machine learning projects, and am part of multiple project teams
+# Hi, I'm Liam
+### I build full-stack apps, machine learning projects, and am part of multiple project teams
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 I'm a Computer Science student at **Binghamton University** (expected May 2028) who enjoys building full-stack applications, working on **machine learning** research, and developing **cybersecurity** tools.
 Right now I'm building a phishing and malicious-link detection dashboard with the Stackhacks Cybersecurity Team and connecting a physical airplane model to the DCS Flight Simulator. Feel free to reach out if you want to talk about **software development**, **ML**, **security**, or hackathon ideas!
 
 ---
 
-## 💻 Most Proficient Languages
+## Most Proficient Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -21,7 +21,7 @@ Right now I'm building a phishing and malicious-link detection dashboard with th
 
 ---
 
-## 💼 Experience
+## Experience
 
 | Role | Organization | Dates | Highlights |
 | :--- | :--- | :--- | :--- |
@@ -31,7 +31,7 @@ Right now I'm building a phishing and malicious-link detection dashboard with th
 
 ---
 
-## 🚀 Projects
+## Projects
 
 | Project | Description | Tech Stack | Dates | Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -42,15 +42,15 @@ Right now I'm building a phishing and malicious-link detection dashboard with th
 
 ---
 
-## 🌐 Connect With Me  
+## Connect With Me  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/liam-fowler5100/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:liam5140@aol.com)
 
 ---
 
-## 🟩 Contribution Graph
+## Contribution Graph
 
 ![Contribution graph](https://ghchart.rshah.org/lfowler51)
 
-**Contributions (As Of 12/11/26): 70**
+**Contributions (As Of 12/23/26): 71**
